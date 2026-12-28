@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Muhammad Hamza, data scientist</title>
+<meta name="claude:search" content="Personal portfolio website of a data scientist, Muhammad Hamza. It is dark, like a data dashboard. It opens with a graduation portrait and an interactive heatmap of economic crises by country and year, then maps four universities and every role on a timeline, and lets visitors move the warning threshold of a real machine learning model and see its confusion matrix and ROC curve. It also shows projects with their results, skills and contact links. Also called a CV site, resume page or developer portfolio.">
+<meta name="description" content="Muhammad Hamza, data scientist in Rome. Machine learning for economic risk, tested on data the model has never seen.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Rethink+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#120e24;--panel:#1c1735;--ink:#f3f0ff;--mute:#b0a8cf;--line:#3a3260;--bar:#5b5188;--sun:#ffc629;--night:#120e24;--red:#ff6b6b;--mint:#4fe0c0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Rethink Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:clamp(22px,2.4vw,28px)}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+section{padding-block:clamp(56px,8vw,104px)}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--sun);font-weight:600;text-decoration:none;color:var(--ink)}
+.b.f{background:var(--sun);color:var(--night)}.b:hover{background:#fff;border-color:#fff;color:var(--night)}
+pre,code,.m{font-family:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:linear-gradient(#231c45 1px,transparent 1px) 0 0/100% 32px,linear-gradient(90deg,#231c45 1px,transparent 1px) 0 0/32px 100%,var(--bg);padding-bottom:clamp(32px,4vw,56px)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:12px}
+nav a{min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+.top{display:grid;gap:32px;padding-top:clamp(16px,3vw,40px)}
+@media(min-width:900px){.top{grid-template-columns:5fr 7fr;gap:56px;align-items:center}}
+h1{font-size:clamp(42px,6vw,76px)}
+.me{display:block;width:clamp(170px,19vw,235px);height:auto;margin-bottom:24px}
+.lead{font-size:clamp(19px,1.8vw,23px);line-height:1.4;margin:20px 0 14px;max-width:32em}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#cal{display:grid;grid-template-columns:max-content repeat(22,minmax(0,1fr));gap:2px;touch-action:pan-y;font-size:13px;line-height:1}
+#cal b{font-weight:400;padding-right:8px;align-self:center;white-space:nowrap}
+#cal i{height:clamp(11px,1.15vw,14px);background:#2b2450}
+#cal i.f{background:#ffc629}#cal i.s{background:#ff6b6b}#cal i.p{background:#5aa2ff}#cal i.e{background:#fff}#cal i.r{background:#4fe0c0}
+#cal.on i:not(.hit){background:#2b2450}#cal i.cur{outline:2px solid #fff;outline-offset:1px;position:relative}
+#cal u{text-decoration:none;white-space:nowrap;padding-top:4px}
+#say{font-weight:600;margin:0 0 10px;min-height:1.6em}
+#types{display:flex;flex-wrap:wrap;gap:0 4px;margin-top:12px}
+#types button{font:600 15px/1 "Rethink Sans",system-ui,sans-serif;color:inherit;background:none;border:2px solid transparent;min-height:44px;padding:0 8px 0 4px;display:flex;align-items:center;gap:8px;cursor:pointer}
+#types button:hover,#types [aria-pressed=true]{border-color:var(--sun)}
+#types s{width:16px;height:16px;display:block}
+.cap{font-size:15px;margin-top:8px;max-width:62ch}
+.full{display:none}@media(min-width:600px){.full{display:inline}.code{display:none}}
+</style>
+<header class="hero"><div class="w">
+<nav aria-label="Sections"><a href="#journey">Journey</a><a href="#model">Try the model</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top"><div>
+<img class="me" src="portrait.jpg" width="720" height="800" alt="Muhammad Hamza on graduation day in Naples, in a navy suit and a laurel wreath">
+<h1>Muhammad Hamza</h1>
+<p class="lead">I am a data scientist. I build machine learning models for economic risk, and I test them on years they have never seen.</p>
+<p>From the University of Sindh to Naples, Istanbul and Novi Sad, now based in Rome. Open to data roles in Italy and across the EU, and to funded PhD positions.</p>
+<div class="go"><a class="b f" href="#model">Try my model</a><a class="b" href="#projects">See my projects</a></div>
+</div><div>
+<p id="say" aria-live="polite">155 crisis years in 30 economies, 2003 to 2024</p>
+<div id="cal" role="img" aria-label="Calendar of crisis years for 30 advanced economies from 2003 to 2024. Greece has the most."></div>
+<div id="types" role="group" aria-label="Show one type of crisis"></div>
+<p class="cap">I coded this calendar by hand for my master's thesis. Point at a square to read it, or pick a type.</p>
+</div></div></div></header>
+
+<style>
+#journey{padding-bottom:clamp(48px,6vw,80px)}#journey h2+p{margin-top:14px;max-width:66ch;color:var(--mute)}
+#map{display:block;width:100%;margin-top:28px}#map text{fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}#map .e{fill:var(--mint);font-weight:400}
+.uni{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:28px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.uni li{border-top:3px solid var(--sun);padding-top:16px}.uni h3{font-size:22px}.uni p{margin-top:8px}.uni .y{color:var(--sun);font-weight:600;margin-top:6px}
+.tl{margin-top:clamp(56px,7vw,88px)}.tl>h3{margin-bottom:12px}
+.tr{display:grid;gap:8px 32px;padding-block:14px;border-top:1px solid var(--line);align-items:center}
+@media(min-width:820px){.tr{grid-template-columns:5fr 6fr}}
+.tr b{display:block}.tr span{color:var(--mute);font-size:15px}
+.trk{position:relative;height:22px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 11.111%)}
+.trk i{position:absolute;top:4px;height:14px;min-width:6px;background:var(--c);border:2px solid var(--c)}.trk i.plan{background:none;border-style:dashed}
+.ax{color:var(--mute);font-size:14px;display:flex}.ax u{flex:1;text-decoration:none}
+@media(max-width:819px){.ax{font-size:13px}}
+</style>
+<section id="journey"><div class="w">
+<h2>Four universities, four countries</h2>
+<p>I started in computer science in Pakistan and came to Italy for data science. My work since then has been about economics: a thesis with Istanbul University, an exchange in Serbia, and Erasmus+ programmes across Europe.</p>
+<svg id="map" role="img" aria-label="Map from Europe to Pakistan showing Jamshoro, Naples, Novi Sad, Istanbul and Rome, with the Erasmus+ host countries Italy, France, Poland, Hungary and Bulgaria"></svg>
+<p class="key"><span><i style="color:var(--sun);background:var(--sun)"></i>Universities</span><span><i style="color:var(--mint)"></i>Erasmus+ programmes, also held in Italy</span><span><i style="color:#fff;background:#fff"></i>Where I live now</span></p>
+<ul class="uni">
+<li><h3>University of Sindh</h3><p class="y">Jamshoro, Pakistan, 2019 to 2022</p><p>BS in Computer Science. I led a team of three on the EEG depression detection project.</p></li>
+<li><h3>University of Naples Federico II</h3><p class="y">Naples, Italy, 2023 to 2026</p><p>MS in Data Science on the economic data science track. Graduated 9 December 2026 with 100/110, supervised by Prof. Antonio D'Ambrosio.</p></li>
+<li><h3>Istanbul University</h3><p class="y">Istanbul, Türkiye, 2025 to 2026</p><p>Visiting researcher for my master's thesis on crisis early warning, with Prof. Esma Nur Çinicioğlu.</p></li>
+<li><h3>University of Novi Sad</h3><p class="y">Serbia, 2025 to 2026</p><p>Erasmus+ exchange at the Faculty of Economics in Subotica. I studied international economics and wrote a paper comparing topic models.</p></li>
+</ul>
+<div class="tl"><h3>Everything on one timeline</h3>
+<p class="key" style="margin-bottom:18px"><span><i style="color:#ffc629;background:#ffc629"></i>Study</span><span><i style="color:#4fe0c0;background:#4fe0c0"></i>Research</span><span><i style="color:#ff6b6b;background:#ff6b6b"></i>Work</span><span><i style="color:#5aa2ff;background:#5aa2ff"></i>Community</span></p>
+<div id="tl"></div>
+<p style="margin-top:22px;max-width:70ch">I have also taught physics, chemistry, maths and English to 9th and 10th grade students in Pakistan.</p></div>
+</div></section>
+
+<style>
+#model{background:var(--panel)}#model h2+p{margin-top:14px;max-width:64ch;color:var(--mute)}
+.ctl{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;margin:32px 0 20px}
+#pick{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px}#model button{font:600 15px/1.2 "Rethink Sans",system-ui,sans-serif;color:var(--ink);background:none;border:2px solid var(--line);min-height:48px;padding:0 14px;cursor:pointer}
+#model button:hover{border-color:var(--ink)}#pick [aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--night)}
+.sl{flex:1 1 300px}.sl label{display:flex;justify-content:space-between;font-weight:600}.sl output{color:var(--sun);font-weight:800}
+#thr{width:100%;height:44px;margin:0;accent-color:var(--sun);cursor:pointer;display:block}
+.lab{display:grid;gap:36px}@media(min-width:900px){.lab{grid-template-columns:7fr 5fr;gap:56px}}
+.lab h3{font-size:17px;letter-spacing:0;margin-bottom:10px}.lab svg{display:block;width:100%;overflow:visible}
+svg text{fill:var(--mute);font:13px "Rethink Sans",system-ui,sans-serif}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;margin-top:10px;color:var(--mute)}.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;border:2px solid}
+#hit{min-height:1.6em;margin-top:8px;font-weight:600}
+.side{display:grid;gap:28px;align-content:start}
+.cm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.cm div{padding:12px 14px;font-size:15px;line-height:1.3;background:var(--bg)}.cm b{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.cm .ok b{color:var(--mint)}.cm .no b{color:var(--red)}
+.pr{margin-top:12px}.pr b{color:var(--sun);font-variant-numeric:tabular-nums}
+.cell{margin-top:44px;background:var(--bg);display:grid}.cell pre{margin:0;padding:18px 20px;font-size:14px;line-height:1.65;overflow-x:auto}.cell pre+pre{border-top:1px solid var(--line);color:var(--mint)}
+.cell em{font-style:normal;color:var(--sun)}.cell q{quotes:none;color:var(--red)}
+</style>
+<section id="model"><div class="w">
+<h2>Try my thesis model</h2>
+<p>These are its real predictions for 30 countries, on years kept out of training. Move the threshold to decide how much risk is enough for a warning.</p>
+<div class="ctl"><div id="pick" role="group" aria-label="Model"></div>
+<div class="sl"><label for="thr"><span>Warn when predicted risk reaches</span><output id="tv" for="thr">30%</output></label><input id="thr" type="range" min="1" max="99" value="30"></div>
+<button id="back" type="button">Back to 30%</button></div>
+<div class="lab"><div><h3>Predicted risk, one dot per country</h3><svg id="dots" height="370" role="img" aria-label="Predicted crisis risk for each country and year, split by the warning threshold"></svg>
+<p class="key"><span><i style="color:var(--red);background:var(--red)"></i>Crisis happened</span><span><i style="color:var(--mint);background:var(--mint)"></i>No crisis</span><span>Solid means the model warned</span></p><p id="hit" aria-live="polite">Point at a dot to see the country.</p></div>
+<div class="side"><div><h3>Confusion matrix</h3><div class="cm" id="cm" aria-live="polite"></div><p class="pr" id="pr"></p></div>
+<div><h3>ROC curve</h3><svg id="roc" height="230" role="img" aria-label="ROC curves of the three models"></svg></div></div></div>
+<p style="margin-top:28px;max-width:70ch">At 30%, XGBoost flagged 29 of 30 countries before 2020, yet it caught only one of the 24 energy crisis years in 2022 and 2023. That limit is why I call it a modest signal and not a forecast.</p>
+<div class="cell"><pre>model = <em>XGBClassifier</em>(n_estimators=500, max_depth=4, learning_rate=0.05,
+                      scale_pos_weight=neg / pos, random_state=42)
+model.<em>fit</em>(X_train, y_train)            # 2003 to 2018, 480 rows, 83 features
+risk = model.<em>predict_proba</em>(X_test)[:, 1]  # 2019 to 2023, 150 rows
+<em>print</em>(<q>"AUROC"</q>, <em>roc_auc_score</em>(y_test, risk).round(3))</pre><pre>AUROC 0.718</pre></div>
+</div></section>
+
+<style>
+.pj{display:grid;gap:28px;padding-block:44px;border-top:1px solid var(--line);margin-top:44px}
+.pj+.pj{margin-top:0}
+@media(min-width:820px){.pj{grid-template-columns:1fr 1fr;gap:64px}}
+.pj p{margin-top:14px;max-width:62ch}.pj .t{color:var(--mute);font-size:15px}
+.pj .l{display:flex;flex-wrap:wrap;gap:4px 22px}.l a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.ch{align-self:center}.ch h4{margin:0 0 14px;font-size:17px;line-height:1.3}
+.ch .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin-bottom:14px}
+.r span:nth-child(2){font-weight:800;font-size:22px;line-height:1.1;font-variant-numeric:tabular-nums}
+.r div{grid-column:1/-1;height:18px;position:relative;background:linear-gradient(var(--line),var(--line)) bottom/100% 1px no-repeat}
+.r div i{display:block;height:100%;background:var(--bar)}.r.k div i{background:var(--sun)}.r.k span:nth-child(2){color:var(--sun)}
+.g div::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:2px dashed var(--ink)}
+.n{font-size:15px;color:var(--mute);margin:0!important}
+.md{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.md li{border:2px solid var(--line);padding:10px 16px;font-weight:600}
+</style>
+<section id="projects"><div class="w">
+<h2>Projects</h2>
+<article class="pj"><div>
+<h3>Early warning for economic crises</h3>
+<p>Will this country be in a crisis next year? I put that question to 30 advanced economies, using 83 features built from World Bank, IMF, governance and market data.</p>
+<p>Of the three main models, only XGBoost showed useful skill, with an AUROC of 0.72 on years it had never seen. I used SHAP values to find out what it had learned. The strongest signal was market volatility two years earlier, well ahead of economic growth.</p>
+<p class="t">Master's thesis with the University of Naples Federico II and Istanbul University. Python, XGBoost, scikit-learn, SHAP.</p>
+<p class="l"><a href="https://github.com/hamzamuhammad-art/early-warning-eu-crises">Code, data and thesis</a></p>
+</div><div class="ch" data-c="0"></div></article>
+<article class="pj"><div>
+<h3>Depression detection from four EEG electrodes</h3>
+<p>Can a cheap headset pick up signs of depression? We tested it on public recordings from 116 people. Four channels did about as well as nineteen, with a modest AUC of 0.71.</p>
+<p>The bigger lesson was about evaluation. If recordings from one person land in both training and test sets, accuracy looks far better than it is.</p>
+<p class="t">Bachelor's final-year project, University of Sindh. I led the team, with Abdul Basit Jatoi and Mahrukh Abbasi. Python, scikit-learn.</p>
+<p class="l"><a href="https://github.com/hamzamuhammad-art/eeg-depression-detection-4ch">Code and report</a></p>
+</div><div class="ch" data-c="1"></div></article>
+<article class="pj"><div>
+<h3>Sorting household waste from photos</h3>
+<p>An image classifier for 12 kinds of household waste, from batteries to brown glass. A network trained from scratch reached 71%. Fine-tuning EfficientNet-B0 took it to 94% on 900 held-out images.</p>
+<p>Plastic, metal and white glass remain the hardest to tell apart.</p>
+<p class="t">Data Mining and Machine Learning course, Federico II. PyTorch, torchvision, Streamlit.</p>
+<p class="l"><a href="https://github.com/hamzamuhammad-art/household-waste-classification">Code and report</a></p>
+</div><div class="ch" data-c="2"></div></article>
+<article class="pj"><div>
+<h3>Comparing five topic models</h3>
+<p>A side-by-side study of classic and neural methods for finding themes in text, carried out during my exchange at the University of Novi Sad.</p>
+<p class="t">Paper under review at the Journal of Innovation and Management.</p>
+</div><div class="ch"><h4>Methods compared</h4><ul class="md"><li>LDA</li><li>NMF</li><li>DMM</li><li>BTM</li><li>BERTopic</li></ul></div></article>
+</div></section>
+
+<style>
+.two{display:grid;gap:32px}@media(min-width:820px){.two{grid-template-columns:5fr 7fr;gap:64px}}
+dl{margin:0}dl div{display:grid;gap:2px 32px;padding-block:18px;border-top:1px solid var(--line)}
+@media(min-width:600px){dl div{grid-template-columns:11em 1fr}}dt{font-weight:800}dd{margin:0}
+</style>
+<section id="skills"><div class="w two"><h2>Skills</h2><dl>
+<div><dt>Programming</dt><dd>Python, R, SQL, Git</dd></div>
+<div><dt>Machine learning</dt><dd>scikit-learn, XGBoost, PyTorch, TensorFlow, SHAP, evaluation with imbalanced classes</dd></div>
+<div><dt>Text</dt><dd>Topic modelling with LDA, NMF and BERTopic, <span style="white-space:nowrap">TF-IDF</span></dd></div>
+<div><dt>Data</dt><dd>pandas, panel data, web scraping with Selenium and BeautifulSoup, World Bank and IMF sources</dd></div>
+<div><dt>Reporting</dt><dd>Matplotlib, seaborn, Excel, LaTeX, Streamlit</dd></div>
+<div><dt>Languages</dt><dd>English (C1), Italian (B1), Urdu, Sindhi, Punjabi</dd></div>
+</dl></div></section>
+
+<style>
+#contact{background:var(--sun);color:var(--night)}#contact ul{list-style:none;padding:0;margin:0;font-size:clamp(18px,2.1vw,25px);font-weight:600}
+#contact li{border-top:2px solid var(--night)}#contact li a{display:block;padding-block:16px;overflow-wrap:anywhere}
+</style>
+<section id="contact"><div class="w two"><div><h2>Have a role or a dataset in mind?</h2><p style="margin-top:16px;max-width:36ch">Email is the fastest way to reach me.</p></div>
+<ul><li><a href="mailto:hamzamuhammad0398@gmail.com">hamzamuhammad0398@gmail.com</a></li>
+<li><a href="https://linkedin.com/in/muhammadhamzaarain">LinkedIn</a></li>
+<li><a href="https://github.com/hamzamuhammad-art">GitHub</a></li></ul></div></section>
+
+<script>{
+// one letter per year 2003-2024: . calm, f financial, s sovereign, p pandemic, e energy, r recession
+const D=[
+["GRC", "Greece", ".....ffsssssssss.p...."],
+["FIN", "Finland", ".....ff..rrrr....p.ee."],
+["ITA", "Italy", ".....ff.sss......p.ee."],
+["PRT", "Portugal", ".....ffsssss.....p...."],
+["HRV", "Croatia", ".....ff.rrrr.....p...."],
+["HUN", "Hungary", ".....ff..rr......p.ee."],
+["IRL", "Ireland", ".....ffssss......p...."],
+["ROU", "Romania", ".....ffss........p.ee."],
+["ESP", "Spain", ".....ffssss......p...."],
+["CYP", "Cyprus", "........sssss....p...."],
+["DEU", "Germany", "r....ff..........p.ee."],
+["LVA", "Latvia", ".....ffs.........p.ee."],
+["BGR", "Bulgaria", "......f....f.....p.ee."],
+["CZE", "Czech Republic", ".....ff..........p.ee."],
+["EST", "Estonia", ".....ff..........p.ee."],
+["LTU", "Lithuania", ".....ff..........p.ee."],
+["NLD", "Netherlands", ".....ff..rr......p...."],
+["SVN", "Slovenia", ".....ff..ss......p...."],
+["SWE", "Sweden", ".....ff..........p.ee."],
+["GBR", "United Kingdom", ".....ff..........p.ee."],
+["USA", "United States", "....fff..........p...."],
+["AUT", "Austria", ".....ff..........p...."],
+["BEL", "Belgium", ".....ff..........p...."],
+["CAN", "Canada", ".....ff..........p...."],
+["DNK", "Denmark", ".....ff..........p...."],
+["FRA", "France", ".....ff..........p...."],
+["JPN", "Japan", ".....ff..........p...."],
+["LUX", "Luxembourg", ".................p...."],
+["MLT", "Malta", ".................p...."],
+["POL", "Poland", ".................p...."]];
+const T={f:['Financial','#ffc629'],s:['Sovereign debt','#ff6b6b'],p:['Pandemic','#5aa2ff'],e:['Energy','#fff'],r:['Recession','#4fe0c0']};
+const cal=document.getElementById('cal'),say=document.getElementById('say'),box=document.getElementById('types'),base=say.textContent;
+cal.innerHTML=D.map(([c,n,s],r)=>`<b><span class="full">${n}</span><span class="code">${c}</span></b>`+[...s].map((k,y)=>`<i class="${k=='.'?'':k}" data-r="${r}" data-y="${y}"></i>`).join('')).join('')
+ +'<b></b>'+[...Array(22)].map((_,y)=>`<u>${[0,7,14].includes(y)?2003+y:''}</u>`).join('');
+let cur,type='';
+const rest=()=>{cur?.classList.remove('cur');cur=null;say.textContent=type?`${T[type][0]}: ${count(type)} of the 155 crisis years`:base};
+const count=k=>D.reduce((a,d)=>a+d[2].split(k).length-1,0);
+const read=e=>{const i=document.elementFromPoint(e.clientX,e.clientY);if(!i?.dataset?.y||!cal.contains(i))return;
+ cur?.classList.remove('cur');cur=i;i.classList.add('cur');const d=D[i.dataset.r],k=d[2][i.dataset.y];
+ say.textContent=`${d[1]}, ${2003+ +i.dataset.y}: ${k=='.'?'no crisis':T[k][0].toLowerCase()+(k=='r'?'':' crisis')}`};
+cal.addEventListener('pointermove',read);cal.addEventListener('pointerdown',read);
+cal.addEventListener('pointerleave',e=>{if(e.pointerType=='mouse')rest()});
+box.innerHTML=Object.entries(T).map(([k,[n,c]])=>`<button id="t-${k}" data-k="${k}" aria-pressed="false"><s style="background:${c}"></s>${n} ${count(k)}</button>`).join('');
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;type=type==b.dataset.k?'':b.dataset.k;
+ for(const x of box.children)x.setAttribute('aria-pressed',x.dataset.k==type);
+ cal.classList.toggle('on',!!type);for(const i of cal.querySelectorAll('i'))i.classList.toggle('hit',!!type&&i.classList.contains(type));rest()});
+const C=[
+ ['What drives the predictions (mean absolute SHAP value)',[['Market volatility (VIX), 2 years earlier',2.2258,'2.23',1],['GDP growth, 3-year average',.6851,'0.69'],['GDP growth',.684,'0.68'],['GDP per person growth',.5737,'0.57'],['Market volatility (VIX), same year',.4217,'0.42'],['Current account',.3355,'0.34']].map(r=>[r[0],r[1]/2.2258,r[2],r[3]]),'Top six of 83 features. These are patterns in the data, not proven causes.',0],
+ ['Same model, two ways of testing it (balanced accuracy)',[['Same person in training and test',.916,'92%'],['Each person in only one of them',.637,'64%',1]],'Nearest neighbours on 19 channels. The dashed line is chance. The best four-channel model reached 67%.',1],
+ ['Correct on 900 unseen photos',[['Guessing',.083,'8%'],['Network trained from scratch',.711,'71%'],['Fine-tuned EfficientNet-B0',.938,'94%',1]],'',0]];
+for(const el of document.querySelectorAll('[data-c]')){const [t,rows,n,g]=C[el.dataset.c];
+ el.innerHTML=`<h4>${t}</h4>`+rows.map(([a,v,s,k])=>`<div class="r${k?' k':''}${g?' g':''}"><span>${a}</span><span>${s}</span><div><i style="width:${v*100}%"></i></div></div>`).join('')+(n?`<p class="n">${n}</p>`:'')}
+const P={"c": ["AUT", "AUT", "AUT", "AUT", "AUT", "BEL", "BEL", "BEL", "BEL", "BEL", "BGR", "BGR", "BGR", "BGR", "BGR", "CAN", "CAN", "CAN", "CAN", "CAN", "CYP", "CYP", "CYP", "CYP", "CYP", "CZE", "CZE", "CZE", "CZE", "CZE", "DEU", "DEU", "DEU", "DEU", "DEU", "DNK", "DNK", "DNK", "DNK", "DNK", "ESP", "ESP", "ESP", "ESP", "ESP", "EST", "EST", "EST", "EST", "EST", "FIN", "FIN", "FIN", "FIN", "FIN", "FRA", "FRA", "FRA", "FRA", "FRA", "GBR", "GBR", "GBR", "GBR", "GBR", "GRC", "GRC", "GRC", "GRC", "GRC", "HRV", "HRV", "HRV", "HRV", "HRV", "HUN", "HUN", "HUN", "HUN", "HUN", "IRL", "IRL", "IRL", "IRL", "IRL", "ITA", "ITA", "ITA", "ITA", "ITA", "JPN", "JPN", "JPN", "JPN", "JPN", "LTU", "LTU", "LTU", "LTU", "LTU", "LUX", "LUX", "LUX", "LUX", "LUX", "LVA", "LVA", "LVA", "LVA", "LVA", "MLT", "MLT", "MLT", "MLT", "MLT", "NLD", "NLD", "NLD", "NLD", "NLD", "POL", "POL", "POL", "POL", "POL", "PRT", "PRT", "PRT", "PRT", "PRT", "ROU", "ROU", "ROU", "ROU", "ROU", "SVN", "SVN", "SVN", "SVN", "SVN", "SWE", "SWE", "SWE", "SWE", "SWE", "USA", "USA", "USA", "USA", "USA"], "y": [2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023, 2019, 2020, 2021, 2022, 2023], "t": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 0, 0], "lr": [0.1412, 0.9889, 0.1416, 0.9983, 0.1258, 0.03854, 0.9697, 0.02874, 0.9953, 0.0004292, 0.3697, 0.9759, 0.07536, 1.0, 0.02555, 0.1341, 0.9987, 0.09426, 0.9713, 0.00139, 0.0004365, 0.5177, 0.0005267, 0.8511, 2.72e-05, 0.1339, 0.9895, 0.1347, 1.0, 0.08237, 0.04455, 0.9256, 0.08068, 0.9777, 0.02348, 0.08568, 0.9674, 0.007217, 0.968, 0.0008445, 0.04501, 0.9962, 0.2251, 0.9976, 0.001287, 0.05948, 0.7844, 0.03409, 1.0, 0.01015, 0.129, 0.9893, 0.08846, 0.9945, 0.1094, 0.2412, 0.9968, 0.1113, 0.9951, 0.01832, 0.122, 0.9971, 0.122, 0.9976, 0.008366, 0.2321, 0.997, 0.04643, 0.9983, 0.0003009, 0.07967, 0.993, 0.02528, 0.9997, 0.006219, 0.09304, 0.9856, 0.04136, 0.9998, 0.9236, 7.29e-05, 0.09907, 0.002228, 0.1324, 0.0001388, 0.2246, 0.9957, 0.07605, 0.9979, 0.01317, 0.2645, 0.998, 0.04503, 0.961, 0.01035, 0.1342, 0.9399, 0.02988, 1.0, 0.002159, 0.07675, 0.5824, 0.003775, 0.8325, 0.0003557, 0.2158, 0.8893, 0.05821, 1.0, 0.02651, 0.0005746, 0.8011, 0.001388, 0.909, 0.000395, 0.04033, 0.8578, 0.01714, 0.9906, 0.0002309, 0.07431, 0.9831, 0.03787, 0.9997, 0.05398, 0.03386, 0.9892, 0.02019, 0.9961, 0.0009739, 0.3552, 0.9969, 0.1871, 0.9999, 0.1955, 0.01751, 0.8555, 0.007879, 0.9955, 0.01236, 0.1192, 0.9648, 0.04178, 0.9923, 0.08623, 0.2597, 0.9997, 0.4175, 0.9949, 0.002251], "rf": [0.356, 0.346, 0.1, 0.322, 0.178, 0.36, 0.384, 0.1, 0.228, 0.038, 0.256, 0.304, 0.062, 0.248, 0.058, 0.34, 0.36, 0.11, 0.286, 0.132, 0.168, 0.36, 0.094, 0.218, 0.086, 0.324, 0.392, 0.066, 0.348, 0.086, 0.31, 0.29, 0.104, 0.326, 0.132, 0.266, 0.298, 0.078, 0.294, 0.084, 0.25, 0.348, 0.164, 0.244, 0.08, 0.32, 0.33, 0.094, 0.368, 0.218, 0.318, 0.392, 0.124, 0.454, 0.35, 0.33, 0.46, 0.144, 0.382, 0.088, 0.358, 0.416, 0.132, 0.28, 0.142, 0.286, 0.494, 0.218, 0.248, 0.146, 0.28, 0.34, 0.086, 0.29, 0.05, 0.302, 0.396, 0.1, 0.228, 0.162, 0.168, 0.18, 0.106, 0.19, 0.152, 0.278, 0.39, 0.18, 0.314, 0.124, 0.346, 0.34, 0.134, 0.292, 0.106, 0.354, 0.364, 0.092, 0.24, 0.1, 0.232, 0.224, 0.068, 0.256, 0.1, 0.342, 0.316, 0.068, 0.308, 0.188, 0.186, 0.21, 0.054, 0.212, 0.032, 0.318, 0.256, 0.088, 0.242, 0.152, 0.308, 0.386, 0.068, 0.278, 0.064, 0.266, 0.414, 0.118, 0.286, 0.064, 0.286, 0.376, 0.1, 0.28, 0.088, 0.276, 0.272, 0.064, 0.218, 0.03, 0.37, 0.374, 0.09, 0.378, 0.128, 0.376, 0.452, 0.242, 0.336, 0.18], "xgb": [0.918, 0.02708, 0.002919, 0.009247, 0.0316, 0.5338, 0.07802, 0.000703, 0.003351, 0.000436, 0.3174, 0.017, 0.0001526, 0.00136, 0.003676, 0.9749, 0.2508, 0.0006714, 0.002868, 0.00113, 0.0663, 0.2933, 0.002345, 0.002121, 0.004224, 0.8953, 0.01433, 0.0006861, 0.01678, 0.0005418, 0.9366, 0.01042, 0.001225, 0.047, 0.00876, 0.9356, 0.07149, 0.000354, 0.01598, 0.001729, 0.7652, 0.1068, 0.01329, 0.005599, 0.0008342, 0.9391, 0.04564, 0.001088, 0.02153, 0.04744, 0.9794, 0.3564, 0.01673, 0.5444, 0.1468, 0.9694, 0.704, 0.001402, 0.1044, 0.002904, 0.9378, 0.37, 0.00191, 0.003086, 0.009788, 0.8957, 0.9807, 0.06534, 0.09415, 0.001963, 0.9019, 0.08309, 0.002261, 0.00134, 0.0005376, 0.3242, 0.09473, 0.001439, 0.001169, 0.01543, 0.738, 0.0008234, 0.001143, 0.001275, 0.003237, 0.9089, 0.2432, 0.003216, 0.009678, 0.004203, 0.9706, 0.06161, 0.0007439, 0.0684, 0.001889, 0.903, 0.004699, 0.000164, 0.01157, 0.002784, 0.7887, 0.02252, 0.0006306, 0.02093, 0.0006717, 0.8838, 0.002253, 0.0003953, 0.02774, 0.06581, 0.6605, 0.006261, 0.0004707, 0.02446, 0.0009359, 0.9073, 0.01817, 0.0002069, 0.001227, 0.003482, 0.9436, 0.01668, 0.000466, 0.001317, 0.0002951, 0.9065, 0.2755, 0.005709, 0.004162, 0.001109, 0.958, 0.5346, 0.0008931, 0.001405, 0.001213, 0.8219, 0.009412, 0.000696, 0.003859, 0.0002592, 0.9197, 0.01732, 0.0005272, 0.02542, 0.01404, 0.9583, 0.5307, 0.01591, 0.007133, 0.005959]};
+const MD={xgb:['XGBoost','0.72'],rf:['Random forest','0.60'],lr:['Logistic regression','0.51']},$=i=>document.getElementById(i),name=Object.fromEntries(D.map(d=>[d[0],d[1]]));
+let md='xgb';const thr=$('thr'),dots=$('dots'),roc=$('roc');
+$('pick').innerHTML=Object.entries(MD).map(([k,[n,a]])=>`<button type="button" id="m-${k}" data-k="${k}">${n}, AUROC ${a}</button>`).join('');
+const curve=k=>{const o=P[k].map((p,i)=>[p,P.t[i]]).sort((a,b)=>b[0]-a[0]);let x=0,y=0,s=[[0,0]];o.forEach(([p,c],i)=>{c?y++:x++;if(o[i+1]?.[0]!==p)s.push([x/96,y/54])});return s};
+const CV=Object.fromEntries(Object.keys(MD).map(k=>[k,curve(k)]));
+const draw=()=>{const h=+thr.value/100,p=P[md],W=dots.clientWidth,L=44,w=W-L-10,H=66,X=v=>L+v*w;
+ $('tv').textContent=thr.value+'%';for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.k==md);
+ let s='';for(let r=0;r<5;r++)s+=`<rect x="${L}" y="${r*H}" width="${w}" height="${H-6}" fill="#120e24"/><text x="0" y="${r*H+35}">${2020+r}</text>`;
+ s+=[0,25,50,75,100].map(v=>`<text x="${X(v/100)}" y="348" text-anchor="${v==100?'end':v?'middle':'start'}">${v}%</text>`).join('');
+ const n=[0,0,0,0,0];p.forEach((v,i)=>{const r=P.y[i]-2019,j=(n[r]++*.618034)%1,c=P.t[i]?'#ff6b6b':'#4fe0c0';
+  s+=`<circle data-i="${i}" cx="${X(v).toFixed(1)}" cy="${(r*H+8+j*(H-22)).toFixed(1)}" r="4.5" stroke="${c}" stroke-width="1.8" fill="${v>=h?c:'#120e24'}"/>`});
+ s+=`<line x1="${X(h)}" x2="${X(h)}" y1="-4" y2="328" stroke="#ffc629" stroke-width="2"/>`;dots.innerHTML=s;
+ let a=0,b=0,c=0,d=0;p.forEach((v,i)=>v>=h?(P.t[i]?a++:b++):(P.t[i]?c++:d++));
+ $('cm').innerHTML=[['ok',a,'crises caught'],['no',c,'crises missed'],['no',b,'false alarms'],['ok',d,'calm years left alone']].map(([k,v,l])=>`<div class="${k}"><b>${v}</b>${l}</div>`).join('');
+ $('pr').innerHTML=`Precision <b>${a+b?(a/(a+b)).toFixed(2):'n/a'}</b>, recall <b>${(a/(a+c)).toFixed(2)}</b>`;
+ const w2=roc.clientWidth,x=v=>34+v*(w2-40),y=v=>194-v*186;
+ roc.innerHTML=`<rect x="34" y="8" width="${w2-40}" height="186" fill="#120e24"/><line x1="${x(0)}" y1="${y(0)}" x2="${x(1)}" y2="${y(1)}" stroke="#5b5188" stroke-dasharray="4 5"/>`
+ +Object.keys(MD).sort(k=>k==md?1:-1).map(k=>`<path d="M${CV[k].map(q=>x(q[0]).toFixed(1)+' '+y(q[1]).toFixed(1)).join('L')}" fill="none" stroke="${k==md?'#ffc629':'#5b5188'}" stroke-width="${k==md?2.5:1.5}"/>`).join('')
+ +`<circle cx="${x(b/96)}" cy="${y(a/54)}" r="6.5" fill="#fff" stroke="#120e24" stroke-width="2"/><text x="28" y="18" text-anchor="end">1</text><text x="28" y="194" text-anchor="end">0</text><text x="34" y="214">False alarm rate, against share of crises caught</text>`};
+thr.addEventListener('input',draw);$('back').addEventListener('click',()=>{thr.value=30;draw()});
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){md=b.dataset.k;draw()}});
+const near=e=>{const q=dots.getBoundingClientRect(),mx=e.clientX-q.left,my=e.clientY-q.top;let g=null,m=196;for(const c of dots.querySelectorAll('circle')){const z=(c.cx.baseVal.value-mx)**2+(c.cy.baseVal.value-my)**2;if(z<m){m=z;g=c}}
+ if(!g)return;for(const c of dots.querySelectorAll('circle'))c.setAttribute('r',c==g?7:4.5);const i=g.dataset.i,v=P[md][i]*100;$('hit').textContent=`${name[P.c[i]]}, ${P.y[i]+1}: predicted risk ${v<1?'under 1':Math.round(v)}%, ${P.t[i]?'crisis happened':'no crisis'}`};
+dots.addEventListener('pointermove',near);dots.addEventListener('pointerdown',near);
+draw();let lw=dots.clientWidth;const ro=new ResizeObserver(()=>{if(dots.clientWidth!=lw){lw=dots.clientWidth;draw()}});ro.observe(dots);
+const G={"W":1200,"H":723,"S":12,"rows":["1111100000000000001100011111000000111111111111111111111111111111111111111111111111111111111111111111","0111000000000000001110011111000000111111111111111111111111111111111111111111111111111111111111111111","1111100000000000001100101000000000111111111111111111111111111111111111111111111111111111111111111111","1011110000000000001111101000000000111111111111111111111111111111111111111111111111111111111111111111","0111110000000000001100100000000000111111111111111111111111111111111111111111111111111111111111111111","0001111000000000000100001000111011111111111111111111111111111111111111111111111111111111111111111111","0000111000000000000110111011111111111111111111111111111111111111111111111111111111111111111111111111","0000111000000000111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111100000111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111111000111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111111000111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111110001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111110011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0010100001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1000000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000010011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000001111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","0000011111111111111111111111111111111111111111111111110011111111111111101011111111111111111111111111","0000001111111111111111111111111111111111111111001110000111111111111110000011111111111111111111111111","0000001111111111111111111111111111111111111110000110000111111111111100000011111111111111111111111111","0000001111111111111111101011111111111111111110000111101111111111111000001111111111111111111111111111","0000001111111111111111100111111111111111111100000110001111111111110000011111111111111111111111111111","0000001111111111110011100001111111111111111000000000000011111111111000011111111111111111111111111111","1000001111110111000011110001111111111111111000000000000001111111111000001111111111111111111111111111","1111111111100000000001111000011111111111110000000000000000011111111000001111111111111111111111111111","1111111111110000001001111000000111111111110000000000000000011111111100000111111111111111111111111111","1111111111100000001000011111000011111111111000001110000000001111111100000101111111111111111111111111","1111111111000000000000000111000011111111111100011111110000011111111110000000111111111111111111111111","1111111100000000001100000111110011111000000011111111111111111111111111000011111111111111111111111111","1111111100001000001100000001001011110000111111111111111111111111111110000011111111111111111111111111","1111111000010000001100000000100001111000011111111111111111111111111110000011111111111111111111111111","1111111100000000000000000000000000110000011111111111111111111111111110000001111111111111111111111111","1111111000000000000000000011000000111100011111111111111111111111111110000001111111111111111111111111","1111110000000000000000001100000000111000011111111111111111111111111110000001111111111111111111111111","1111100000001101111100000000000000010000010111111111011111111111111111100011111111111111111111111111","1000000011111111111110000000000000000000001010001100111111111111111111111111111111111111111111111111","1000001111111111111110000000000000000000000000000010111111111111111111111111111111111111111111111111","1111111111111111111110000000000000000000000000001100111111111111111111111111111111111111111111111111","1111111111111111111100000000000000000000000000000000111111111111111111111111111111111111111111111111","1111111111111111111110000000000000000000000000000000111111111111111111111111111111111111111111111111","1111111111111111111111100000000000000000000000000001111111111111111111111111111111111111111111111111","1111111111111111111111111110000001111000000000000001111111111111111111111111111111111111111111111111","1111111111111111111111111110000011111110000000100001111111111111111111111111111111111111111111111111","1111111111111111111111111111110001111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111","1111111111111111111111111111111111111111111111111111111111111111111000011111111111111111111111111111","1111111111111111111111111111111111111111111111110111111111111111111100011111111111111111111111111111","1111111111111111111111111111111111111111111111111011111111111111111100001111111111111111111111111111","1111111111111111111111111111111111111111111111111100111111111111111110000111111111111111111111111111","1111111111111111111111111111111111111111111111111100011111111111111111000001000111111111111111111111","1111111111111111111111111111111111111111111111111100011111111111111111010000000111111111111111111111","1111111111111111111111111111111111111111111111111110001111111111111111110000010000001110000111111111","1111111111111111111111111111111111111111111111111110001111111111111111110000110000000000000011111111","1111111111111111111111111111111111111111111111111111000111111111111111111111111100000000000001111111","1111111111111111111111111111111111111111111111111111000011111111111111111111111110000000000000111111","1111111111111111111111111111111111111111111111111111100011111111111111111111111111000000000000111111","1111111111111111111111111111111111111111111111111111110011111111111111111111111111000000000000011111"],"C":{"Jamshoro":[1114,651],"Naples":[304,373],"Rome":[278,352],"Novi Sad":[388,283],"Istanbul":[525,370],"France":[128,252],"Poland":[380,127],"Hungary":[369,241],"Bulgaria":[471,336]}};
+const map=$('map'),drawMap=()=>{const W=map.clientWidth,k=W/G.W,sm=W<700;map.setAttribute('height',G.H*k);
+ let d='';G.rows.forEach((r,j)=>{for(let i=0;i<r.length;i++)if(r[i]=='1')d+=`M${((i+.5)*G.S*k).toFixed(1)} ${((j+.5)*G.S*k).toFixed(1)}h0`});
+ const p=n=>G.C[n].map(v=>v*k),arc=(a,b,u)=>{const[x,y]=p(a),[z,w]=p(b);return`M${x} ${y}Q${(x+z)/2} ${(y+w)/2-u*k} ${z} ${w}`};
+ let s=`<path d="${d}" stroke="#3a3260" stroke-width="${7*k}" stroke-linecap="round"/><path d="${arc('Jamshoro','Naples',260)}${arc('Naples','Novi Sad',50)}${arc('Naples','Istanbul',-70)}" fill="none" stroke="#ffc629" stroke-width="2"/>`;
+ for(const n of['France','Poland','Hungary','Bulgaria']){const[x,y]=p(n);s+=`<circle cx="${x}" cy="${y}" r="${sm?4:6}" fill="#120e24" stroke="#4fe0c0" stroke-width="2.5"/>`+(sm?'':`<text class="e" x="${x+12}" y="${y+4}">${n}</text>`)}
+ for(const[n,a,dx,dy]of[['Jamshoro','end',-12,5],['Naples','start',sm?-4:4,sm?20:25],['Novi Sad','start',12,5],['Istanbul','start',12,5],['Rome','end',-12,5]]){const[x,y]=p(n);
+  s+=`<circle cx="${x}" cy="${y}" r="${sm?5:8}" fill="${n=='Rome'?'#fff':'#ffc629'}" stroke="#120e24" stroke-width="2"/><text x="${x+dx}" y="${y+dy}" text-anchor="${a}" style="font-size:${sm?13:16}px">${n}</text>`}
+ map.innerHTML=s};
+drawMap();let mw=map.clientWidth;const rm=new ResizeObserver(()=>{if(map.clientWidth!=mw){mw=map.clientWidth;drawMap()}});rm.observe(map);
+// [colour, title, detail, start, end, planned]; the axis runs from 2019 to the end of 2027
+const Y='#ffc629',MI='#4fe0c0',CO='#ff6b6b',BL='#5aa2ff';
+const TL=[[Y,'BS in Computer Science','University of Sindh, 2019 to 2022',2019,2023],
+[BL,'Department organiser, trips and events','University of Sindh, March 2021 to December 2022',2021.17,2023],
+[CO,'Business analyst for a US-based client','Remote, January to August 2023. Customer segmentation in SQL and R. Engagement rose 20% and conversions 12%.',2023,2023.67],
+[Y,'MS in Data Science','University of Naples Federico II, September 2023 to December 2026',2023.67,2026.94],
+[CO,'Freelance student consultant','February 2024 to August 2026. Advised students from India, Pakistan and Bangladesh on admissions and study visas.',2024.08,2026.67],
+[BL,'Seven Erasmus+ programmes','Italy, Poland, Bulgaria, Hungary and France, 2024 to 2025. I ran seminars afterwards to share what we learned.',2024,2026],
+[MI,'Visiting researcher','Istanbul University, July 2025 to August 2026',2025.57,2026.62],
+[Y,'Erasmus+ exchange semester','University of Novi Sad, winter 2025 to 2026',2025.84,2026.16],
+[Y,'Apple Foundation Program','Apple Developer Academy, Naples, March 2026',2026.17,2026.25],
+[CO,'Freelance data science consultant','Since December 2026',2026.92,2027],
+[MI,'Erasmus+ traineeship, starting next','With Prof. Çinicioğlu, Istanbul University, from January 2027',2027,2027.5,1]];
+const ax='<div class="tr" style="border:0;padding-block:0 6px"><div></div><div class="ax">'+[...Array(9)].map((_,i)=>`<u>${innerWidth<820?"'"+(19+i):2019+i}</u>`).join('')+'</div></div>';
+$('tl').innerHTML=ax+TL.map(([c,n,d,a,b,p])=>`<div class="tr"><div><b>${n}</b><span>${d}</span></div><div class="trk" aria-hidden="true" style="--c:${c}"><i class="${p?'plan':''}" style="left:${(a-2019)/9*100}%;width:${(b-a)/9*100}%"></i></div></div>`).join('');
+}</script></body></html>
