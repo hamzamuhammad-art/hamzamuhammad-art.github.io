@@ -54,7 +54,7 @@ h1{font-size:clamp(42px,6vw,76px)}
 <p class="lead">I’m a data scientist. I build and test machine learning models on real, messy data and explain what drives them.</p>
 <p>I combine careful research methods with applied modelling in Python, R and SQL.</p>
 <p style="margin-top:12px"><b>Looking for data scientist, data analyst and business analyst roles</b> in Rome, across Italy and in the EU. Available now.</p>
-<div class="go"><a class="b f" href="#projects">My projects</a><a class="b" href="https://hamzamuhammad-art.github.io/Muhammad_Hamza_CV.pdf">Download CV</a><a class="b" href="#contact">Contact me</a></div>
+<div class="go"><a class="b f" href="#projects">My projects</a><a class="b" href="#contact">Contact me</a></div>
 </div><div>
 <p id="say" aria-live="polite">155 crisis years in 30 economies, 2003 to 2024</p>
 <div id="cal" role="img" aria-label="Calendar of crisis years for 30 advanced economies from 2003 to 2024. Greece has the most."></div>
@@ -191,11 +191,10 @@ dl{margin:0}dl div{display:grid;gap:2px 32px;padding-block:18px;border-top:1px s
 
 <style>
 #contact{background:var(--sun);color:var(--night)}#contact ul{list-style:none;padding:0;margin:0;font-size:clamp(18px,2.1vw,25px);font-weight:600}
-#contact li{border-top:2px solid var(--night)}#contact li a{display:block;padding-block:16px;overflow-wrap:anywhere}
+#contact li{border-top:2px solid var(--night)}#contact .em{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;padding-block:16px}#contact .em span{flex:1 1 100%;font-size:16px}#contact .em a{padding-block:6px;font-size:clamp(15px,4.7vw,30px);font-weight:800}@media(min-width:820px){#contact .em a{font-size:clamp(19px,2.2vw,30px)}}#cp{font:600 16px "Rethink Sans",system-ui,sans-serif;color:#fff;background:var(--night);border:0;min-height:44px;padding:0 16px;cursor:pointer}#contact li a{display:block;padding-block:16px;overflow-wrap:anywhere}
 </style>
 <section id="contact"><div class="w two"><div><h2>Have a role or a dataset in mind?</h2><p style="margin-top:16px;max-width:36ch">Email is the fastest way to reach me.</p></div>
-<ul><li><a href="mailto:hamzamuhammad0398@gmail.com">hamzamuhammad0398@gmail.com</a></li>
-<li><a href="https://hamzamuhammad-art.github.io/Muhammad_Hamza_CV.pdf">CV (PDF)</a></li>
+<ul><li class="em"><span>Email</span><a href="mailto:hamzamuhammad0398@gmail.com">hamzamuhammad0398@gmail.com</a><button id="cp" type="button">Copy email</button></li>
 <li><a href="https://linkedin.com/in/muhammadhamzaarain">LinkedIn</a></li>
 <li><a href="https://github.com/hamzamuhammad-art">GitHub</a></li></ul></div></section>
 
@@ -305,4 +304,5 @@ const TL=[[Y,'BS in Computer Science','University of Sindh, 2019 to 2022',2019,2
 [MI,'Erasmus+ traineeship, starting next','With Prof. Çinicioğlu, Istanbul University, from January 2027',2027,2027.5,1]];
 const ax='<div class="tr" style="border:0;padding-block:0 6px"><div></div><div class="ax">'+[...Array(9)].map((_,i)=>`<u>${innerWidth<820?"'"+(19+i):2019+i}</u>`).join('')+'</div></div>';
 $('tl').innerHTML=ax+TL.map(([c,n,d,a,b,p])=>`<div class="tr"><div><b>${n}</b><span>${d}</span></div><div class="trk" aria-hidden="true" style="--c:${c}"><i class="${p?'plan':''}" style="left:${(a-2019)/9*100}%;width:${(b-a)/9*100}%"></i></div></div>`).join('');
+const cp=$('cp');cp.addEventListener('click',()=>navigator.clipboard.writeText('hamzamuhammad0398@gmail.com').then(()=>cp.textContent='Copied',()=>cp.textContent='Select and copy it'));
 }</script></body></html>
